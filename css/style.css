@@ -128,7 +128,7 @@ Table of content:
 
   --background:#F8FBF3;
 
-  --logo-width: 220px;
+  --logo-width: 150px;
 
   --border-default: solid 1px rgba(30, 30, 30, 1);
   --bg-color-even: #E8E8E8;
@@ -380,7 +380,7 @@ header.autoshow.scrollOff {
 
 header div#logo {
   color: white;
-  max-width: 160px;
+  max-width: none;
   -webkit-transition: all 0.3s;
   -moz-transition: all 0.3s;
   -ms-transition: all 0.3s;
@@ -388,8 +388,23 @@ header div#logo {
   transition: all 0.3s;
 }
 
+header div#logo .brand-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  white-space: nowrap;
+}
+
+header div#logo .brand-name {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+}
+
 header div#logo img{
   width: var(--logo-width);
+  max-height: 48px;
+  object-fit: contain;
 }
 
 header .logo-2 {
